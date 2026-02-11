@@ -1,9 +1,10 @@
 Hi
 From Rainbow
 violet
-indigo
+ink
 blue
 green
 yellow
 orange
 red
+vibgyor
